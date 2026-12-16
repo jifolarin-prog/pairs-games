@@ -89,8 +89,9 @@ function startGame() {
 function selectCard(card) {
 
     // Stop invalid selections
-    if (gameLocked || card.disabled) || card === firstCard{return;
-                                                          }
+    if (gameLocked || card.disabled) || card ===firstCard{
+        return;
+    }
 
     // Reveal the card
     card.textContent = card.dataset.symbol;
