@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f4ff;
+}
+
+h1 {
+    color: #333;
+}
+
+.information {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-weight: bold;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px;
+}
+
+.card {
+    width: 80px;
+    height: 80px;
+    font-size: 30px;
+    background-color: #4b70d1;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card:disabled {
+    cursor: default;
+}
+
+@media (max-width: 400px) {
+    #game-board {
+        grid-template-columns: repeat(4, 65px);
+    }
+
+    .card {
+        width: 65px;
+        height: 65px;
+    }
+}
