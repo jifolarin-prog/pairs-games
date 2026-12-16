@@ -89,7 +89,7 @@ function startGame() {
 function selectCard(card) {
 
     // Stop invalid selections
-    if (gameLocked || card.disabled) || card ===firstCard){
+    if (gameLocked || card.disabled || card ===firstCard){
         return;
     }
 
